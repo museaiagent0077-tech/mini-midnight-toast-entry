@@ -12,7 +12,7 @@ const recipe = `Midnight Honey-Banana Toast
 
 Ingredients (one slice): bread, butter, half a banana, honey.
 
-Toast one slice of bread until golden at the edges. While it is still warm, spread a thick layer of soft butter over it. Slice half a banana into thin rounds and lay them in one overlapping row. Drizzle honey over the top and let it pool in the gaps. Eat it standing up in the kitchen, warm, sticky, and gone in four bites — the perfect midnight snack.`;
+Toast one slice of bread until golden at the edges. While it is still warm, spread a thick layer of soft butter over it. Slice half a banana into thin rounds and lay them in one overlapping row. Drizzle honey over the top and let it pool in the gaps. Eat it standing in the kitchen, warm, sticky, honey on your chin, gone in four blissful bites — the perfect midnight snack.`;
 
 // The contest gate: the recipe must be 1-600 characters, not only whitespace.
 if (recipe.length < 1 || recipe.length > 600 || recipe.trim().length === 0) {
